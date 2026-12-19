@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>LoomCAD</name>
+  <description>Automotive and custom wiring harness workbench for FreeCAD with WireViz YAML import, parametric connectors, 3D routing, and BOM/cut-list export.</description>
+  <version>0.1.0</version>
+  <date>2026-12-19</date>
+  <maintainer name="Christopher Poschen" email="christopherposchen@gmail.com">LoomCAD Community</maintainer>
+  <license file="LICENSE">GNU3</license>
+  <url type="repository" branch="main">https://github.com/USERNAME/LoomCAD</url>
+  <icon>resources/icons/loomcad.svg</icon>
+  <content>
+    <workbench>
+      <classname>LoomCADWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <tag>wiring</tag>
+      <tag>harness</tag>
+      <tag>automotive</tag>
+      <tag>wireviz</tag>
+    </workbench>
+  </content>
+</package>

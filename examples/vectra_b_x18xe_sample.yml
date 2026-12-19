@@ -1,0 +1,67 @@
+# LoomCAD Example: Opel / Vauxhall Vectra B X18XE (Simtec 56.5)
+# Injector & Camshaft Sensor Breakout Harness via Deutsch DT Bulkhead Connector
+
+connectors:
+  X_ECU_DT12:
+    type: Deutsch DT
+    pincount: 8
+    pinlabels: [IGN_12V_A, IGN_12V_B, INJ1_SIG, INJ2_SIG, INJ3_SIG, INJ4_SIG, CMP_5V, CMP_SIG]
+  X_INJ_1:
+    type: AMP JPT
+    pincount: 2
+    pinlabels: [+12V, SIG]
+  X_INJ_2:
+    type: AMP JPT
+    pincount: 2
+    pinlabels: [+12V, SIG]
+  X_INJ_3:
+    type: AMP JPT
+    pincount: 2
+    pinlabels: [+12V, SIG]
+  X_INJ_4:
+    type: AMP JPT
+    pincount: 2
+    pinlabels: [+12V, SIG]
+  X_CMP_SENSOR:
+    type: AMP JPT
+    pincount: 3
+    pinlabels: [+5V, SIG, GND]
+
+cables:
+  W_INJ1:
+    gauge: 1.0 mm2
+    colors: [RD/BU, BR/BL]
+  W_INJ2:
+    gauge: 1.0 mm2
+    colors: [RD/BU, BR/GN]
+  W_INJ3:
+    gauge: 1.0 mm2
+    colors: [RD/BU, BR/RD]
+  W_INJ4:
+    gauge: 1.0 mm2
+    colors: [RD/BU, BR/YE]
+  W_CMP:
+    gauge: 0.75 mm2
+    colors: [RD/WH, GN/GY]
+
+connections:
+  -
+    - X_ECU_DT12: [1, 3]
+    - W_INJ1: [1, 2]
+    - X_INJ_1: [1, 2]
+  -
+    - X_ECU_DT12: [1, 4]
+    - W_INJ2: [1, 2]
+    - X_INJ_2: [1, 2]
+  -
+    - X_ECU_DT12: [2, 5]
+    - W_INJ3: [1, 2]
+    - X_INJ_3: [1, 2]
+  -
+    - X_ECU_DT12: [2, 6]
+    - W_INJ4: [1, 2]
+    - X_INJ_4: [1, 2]
+  -
+    - X_ECU_DT12: [7, 8]
+    - W_CMP: [1, 2]
+    - X_CMP_SENSOR: [1, 2]
